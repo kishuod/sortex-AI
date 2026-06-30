@@ -173,6 +173,21 @@ sortex-ai/
 
 Do not publish `.env`, database dumps, uploaded documents, TLS private keys, or local OCR model caches. To report a vulnerability, follow [SECURITY.md](SECURITY.md).
 
+## Open-source release improvements
+
+The initial public release was prepared with the following repository and deployment improvements:
+
+- removed local IDE boilerplate and excluded virtual environments, OCR model caches, database backups, uploaded data, certificates, and private `.env` files;
+- replaced real provider credentials with a documented, empty `.env.example` template;
+- added reproducible development and production Compose configurations;
+- corrected the production PostgreSQL image to include pgvector support;
+- added backend tests, frontend production builds, Compose validation, and dependency updates to GitHub Actions;
+- added Dependabot, contribution guidelines, a security policy, deployment guidance, editor settings, and an explicit MIT license;
+- updated vulnerable direct frontend dependencies and separated build-time packages from runtime dependencies;
+- verified 62 backend tests, a clean frontend production build, and zero known runtime npm vulnerabilities at release preparation time.
+
+See [docs/OPEN_SOURCE_RELEASE.md](docs/OPEN_SOURCE_RELEASE.md) for the complete preparation and verification record.
+
 ## Contributing
 
 Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and validation steps.
