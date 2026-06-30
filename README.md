@@ -56,7 +56,7 @@ Upload -> file validation -> OCR -> document classification
 ### 1. Configure the application
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/sortex-ai.git
+git clone https://github.com/kishuod/sortex-AI.git
 cd sortex-ai
 cp .env.example .env
 ```
